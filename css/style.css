@@ -1,0 +1,19 @@
+.loading {
+  display:none
+}
+.page-hidden {
+  display:none !important
+}
+.sidebar-overlay {
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,0.4);
+  z-index:40;
+  display:none
+}
+.sidebar-overlay.active {
+  display:block
+}
+.recipe-card img, .product-card img {
+  background-color:#f3f4f6
+}
